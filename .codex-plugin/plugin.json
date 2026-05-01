@@ -1,0 +1,40 @@
+{
+  "name": "gemini-codex-plugin",
+  "version": "1.0.0",
+  "description": "Codex-native Gemini CLI delegation for rescue, review, and autonomous execution.",
+  "author": {
+    "name": "madciapka and contributors",
+    "url": "https://github.com/madciapka"
+  },
+  "homepage": "https://github.com/madciapka/gemini-codex-plugin",
+  "repository": "https://github.com/madciapka/gemini-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "gemini",
+    "delegation",
+    "review",
+    "executor"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Gemini for Codex",
+    "shortDescription": "Delegate Codex tasks to Gemini CLI.",
+    "longDescription": "A Codex-native plugin and skill for Gemini CLI setup checks, second opinions, code review, adversarial review, autonomous execution, background jobs, sandbox policy, and structured handoffs.",
+    "developerName": "madciapka and contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Terminal",
+      "Background Jobs",
+      "Code Review",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Ask Gemini for a second opinion on this bug.",
+      "Have Gemini review my working tree.",
+      "Delegate this plan to Gemini."
+    ],
+    "brandColor": "#4285F4"
+  }
+}
